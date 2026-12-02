@@ -1,0 +1,18 @@
+{
+  "name": "atlassian",
+  "version": "1.0.0",
+  "title": "مكتبة atlassian للغة APL",
+  "description": "أدوات أتلاسيان. كلمات عربية للغة APL تلف حزمة atlassian.",
+  "entry": "atlassian_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atlassian-python-api"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atlassian"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atlassian"
+}
