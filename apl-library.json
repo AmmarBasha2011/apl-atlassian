@@ -15,5 +15,5 @@
   "atlassian"
  ],
  "homepage": "https://github.com/AmmarBasha2011/apl-atlassian",
- "package": "atlassian"
+ "package": "atlassian-python-api"
 }
